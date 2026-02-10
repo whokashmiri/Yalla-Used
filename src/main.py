@@ -45,7 +45,7 @@ async def open_tab(browser: nd.Browser, url: str, prefer_new_tab: bool = True):
     return await browser.get(url)
 
 
-async def one_run(browser: nd.Browser, keeper: Any, start_url: str, max_pages: int, concurrency: int, stop_after_existing: int):
+async def one_run(browser: nd.Browser, keeper: any, start_url: str, max_pages: int, concurrency: int, stop_after_existing: int):
     """
     One full sweep over pages.
     Stop early if we hit `stop_after_existing` consecutive ads that already exist in DB.

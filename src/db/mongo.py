@@ -24,8 +24,8 @@ def get_collection() -> Collection:
     )
 
     if _client is None:
-        log("db", f"Connected uri={uri}")
-        log("db", f"Target db={db_name} collection={col_name}")
+        log("db", f"Connected ")
+        # log("db", f"Target db={db_name} collection={col_name}")
         _client = MongoClient(uri)
 
     return _client[db_name][col_name]
